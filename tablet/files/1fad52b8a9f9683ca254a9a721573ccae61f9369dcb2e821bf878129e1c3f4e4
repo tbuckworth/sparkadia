@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#2a1658" />
+    <link rel="icon" href="./app/icon-192.png" />
+    <link rel="apple-touch-icon" href="./app/icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Sparkadia</title>
+    
+  </head>
+  <body>
+    <div id="app"></div>
+    <script crossorigin id="vite-legacy-polyfill" src="./assets/polyfills-legacy-5Ixkqaf5.js"></script>
+    <script crossorigin id="vite-legacy-entry" data-src="./assets/index-legacy-8QukEZ1W.js">!function(){var e=document.getElementById('vite-legacy-entry');if(!e||"SCRIPT"!=e.tagName)for(var t=document.getElementsByTagName("script"),n=t.length;n--;){if(t[n].id=='vite-legacy-entry'){e=t[n];break}}System.import(e.getAttribute('data-src'))}()</script>
+  </body>
+</html>
